@@ -3,7 +3,11 @@
 import os
 
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import OpenAI, APIError
+
+
+class ModelError(Exception):
+    """The model call failed; the message is a plain reason you can show the user."""
 
 
 def create_client():
@@ -35,7 +39,8 @@ def build_messages(settings, history):
 
 
 def ask_model(client, settings, history):
-    """Send the conversation to the model. Returns the reply and some stats."""
+    """Send the conversation to the model. Returns the reply and stats,
+    or raises ModelError with a plain-words reason so the caller can report it."""
     try:
         messages = build_messages(settings, history)
         response = client.chat.completions.create(
@@ -44,12 +49,16 @@ def ask_model(client, settings, history):
             max_tokens=settings["model"].get("max_tokens", 200),
             temperature=settings["model"].get("temperature", 0.7),
         )
-        return {
-            "reply": response.choices[0].message.content,
-            "messages_sent": len(messages),
-            "tokens_in": response.usage.prompt_tokens,
-            "tokens_out": response.usage.completion_tokens,
-        }
-    except Exception:
-        # Something went wrong with the request; let the chat keep going.
-        return None
+    except APIError as err:
+        # Connection, rate limit, or a rejected request.
+        raise ModelError(f"the model didn't answer: {err}") from err
+    except KeyError as err:
+        # A value we need is missing from settings.json (a typo'd key, etc.).
+        raise ModelError(f"settings.json is missing {err}") from err
+
+    return {
+        "reply": response.choices[0].message.content,
+        "messages_sent": len(messages),
+        "tokens_in": response.usage.prompt_tokens,
+        "tokens_out": response.usage.completion_tokens,
+    }

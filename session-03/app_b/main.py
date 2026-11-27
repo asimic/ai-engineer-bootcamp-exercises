@@ -35,8 +35,11 @@ def main():
         turn += 1
         history.append({"role": "user", "content": user_text})
 
-        result = ask_model(client, settings, history)
-        if result is None:
+        try:
+            result = ask_model(client, settings, history)
+        except Exception as err:
+            history.pop()  # take back the message we couldn't send
+            print(f"\n({err}. Try again.)")
             continue
 
         history.append({"role": "assistant", "content": result["reply"]})
