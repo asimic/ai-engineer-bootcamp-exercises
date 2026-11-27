@@ -32,10 +32,17 @@ def build_system_prompt(settings):
     return prompt
 
 
+# def build_messages(settings, history):
+#     """Put the system prompt in front of the conversation so far."""
+#     system_message = {"role": "system", "content": build_system_prompt(settings)}
+#     return [system_message] + history
+
 def build_messages(settings, history):
     """Put the system prompt in front of the conversation so far."""
     system_message = {"role": "system", "content": build_system_prompt(settings)}
-    return [system_message] + history
+    max_turns = settings["history"]["max_turns"]
+    recent_history = history[-max_turns * 2:] if max_turns else history
+    return [system_message] + recent_history
 
 
 def ask_model(client, settings, history):
