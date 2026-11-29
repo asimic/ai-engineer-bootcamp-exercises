@@ -21,12 +21,19 @@ python session-04/round_1/check.py
 
 ## My notes
 
-- The error type (the first word of the last line):
-- The message (the rest of the last line):
-- The last line of the trace that is in my own file (file name and line number):
+- The error type (the first word of the last line):  
+  `ValueError`
+- The message (the rest of the last line):  
+  `unconverted data remains: :30`
+- The last line of the trace that is in my own file (file name and line number):  
+  `File ".../session-04/round_1/study_report.py", line 23, in minutes_studied`  
+    `start = datetime.strptime(session["start"], TIME_FORMAT)`
 - The assistant's diagnosis, in one sentence:
-- Which words in the error message does that diagnosis explain?
-- Did the assistant finish the job, or send me to check something?
+  `TIME_FORMAT parses only down to minute, but your log entries carry seconds too.`
+- Which words in the error message does that diagnosis explain?  
+  `strptime parses YYYY-MM-DD HH:MM successfully, then hits the leftover :30  in the data and raises ValueError`
+- Did the assistant finish the job, or send me to check something?  
+  `Suggested that if the log is mixed - some entries HH:MM and some HH:MM:SS - then simply adding %S will make the other direction fail`
 
 ## Hints
 
