@@ -19,10 +19,34 @@ python session-04/round_3/deploy_check.py
 ## My notes
 
 - The error type and message on the clean machine:
+  ```
+  ModuleNotFoundError: No module named 'tabulate'
+  ```
 - Why the app works in my Codespace:
+  ```
+  It was installed by running stage_gauntlet.py.
+  ```
 - What I changed, and in which file:
+  ```
+  I am already running .venv on my computer.
+  To reproduce the problem I executed `pip3 uninstall tabulate.
+  Now I am just installing it again.
+  ```
 - The two environments in this round are:
+  ```
+  For this round I think we are talking about development and production envs.
+  ```
 - Did the assistant finish the job, or send me to check something?
+  ```
+  This is the /redacted/ answer after sharing just the trace with AI coding agent: 
+
+  "Simple missing dependency. Install it with pip: pip install tabulate"
+
+  I skipped running deploy_check.py as I already fixed the problem.
+  Also, round_3/requirements.txt already contained tabulate.
+  ```
+
+  
 
 ## Hints
 
