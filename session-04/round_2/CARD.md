@@ -19,10 +19,27 @@ python session-04/round_2/check.py
 ## My notes
 
 - What kind of problem is this, going by the last line of the error?
+  `openai.AuthenticationError: Error code: 401 - User not found.`
 - What did my assistant tell me to do? Did that fix it?
+  ```
+  Most likely causes (ranked):
+  - Key doesn't match the endpoint. The LLM_API_KEY was issued by a different provider/tenant than the one at LLM_BASE_URL. (Very common with OpenAI-compatible gateways.)
+  - Stale/overridden env var. load_dotenv() does not override existing env vars. If LLM_API_KEY is already exported in your shell (old/revoked key), it shadows the value in .env. Check with   echo $LLM_API_KEY.
+  - Wrong .env being loaded. Run from the wrong directory, or a .env in a parent dir is picked up.
+  - Key is revoked, expired, or not yet activated on that service.
+  - Wrong base_url / region / environment (e.g., key for prod sent to a sandbox, or vice versa).
+  ```
+
+  The fix suggested didn't work
+  `load_dotenv(override=True)`
 - What was really wrong, in one sentence:
+  `Wrong .env being loaded.`, but it couldn't spot it itself as it didn't have access to the project - just the content of `ask_once.py` and the trace.
 - The command that showed me:
+  'n/a`
 - Did the assistant finish the job, or send me to check something?
+  All the suggestion where guessings without having the access to the project folder.
+
+  I deleted round_2 .env file. That fixed the error. And I had to do it on all of my computers (on which I had that repo).
 
 ## Hints
 
