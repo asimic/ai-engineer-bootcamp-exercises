@@ -40,10 +40,29 @@ python ../check.py
 ## My notes
 
 - Where the key was (the commit's short code and its message):
+  ```
+  b26ccd5 
+  Add settings
+  ```
 - The command that showed me the key:
+  ```
+  git show b26ccd5
+  ```
 - Why deleting the line did not fix it:
+  ```
+  Commits are preserved - they are still in history.
+  ```
 - The three steps of the response, in order:
+  ```
+  Sorry, don't understand the request.
+  ```
 - Did the assistant finish the job, or send me to check something?
+  ```
+  Opened AI coding agent from practice_repo directory and asked it to help me find exposed API key.
+
+  It found it in git history. Looked for more evidence, want to check if commits were pushed online.
+  Stopped it, but ask how to handle this situation. There were a couple of interesting ideas.
+  ```
 
 ## Hints
 
