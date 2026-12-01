@@ -22,6 +22,7 @@ QUESTIONS = [
 for question in QUESTIONS:
     print(f"\nQ: {question}")
     try:
+        sleep(2.1)
         answer = ask(question)
         print(f"A: {answer}")
         

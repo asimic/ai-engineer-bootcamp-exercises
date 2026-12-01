@@ -28,11 +28,44 @@ python session-04/round_4/check.py
 ## My notes
 
 - In part 1, what did I paste, and what did the assistant ask me for?
+  ```
+  Unfortunately, quiz_bot.py already had a solution.
+  It seems I synced fork after the session, and I got the solution
+  https://github.com/asimic/ai-engineer-bootcamp-exercises/commit/e62a358c60afbf431ad57a356d1d8ec0bd15a499
+
+  But for the practice I modified it as per recording (quiz_bot_xs.py).
+  Now it's hard to figure out what's my way of solving this problem, and how much I am affected by seeing the real error on the screen.
+  ```
 - The log line that named the cause (copy it here):
+  ```
+  I extended the line that print message to:
+
+  print(f"Something went wrong: {type(error).__name__} {error}.")
+
+  This way I can see error name and message.
+  Name: PracticeAPIError 
+  Message: Error code: 429 - Rate limit exceeded: 2 requests per 4 seconds. Try again in 4 seconds.
+  ```
 - The status code in it, and what it means:
+  ```
+  429 Too Many Requests / Rate limit exceeded
+  ```
 - What I changed to fix it:
+  ```
+  Knowing the error name -> PracticeAPIError, I can write a specific error handling.
+  And still keep a general exception for other kind of exceptions.
+  Already done in quiz_bot.py - I just added sleep.
+  ```
 - One thing that must never appear in a log line:
+  ```
+  Any secret like, e.g., api_key or password
+  ```
 - Did the assistant finish the job, or send me to check something?
+  ```
+  Shared quiz_bot_sz.py and stdout with unhelpful error messages.
+
+  AI coding agent suggested to find out more about the error by printing "error" as part of print statement - similar to what I did in quiz_bot_xs.py
+  ```
 
 ## Hints
 
