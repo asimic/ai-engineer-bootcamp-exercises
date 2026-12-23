@@ -1,0 +1,30 @@
+Judging:     answers_question, 8 answers from second_answers.json
+Judge model: google/gemma-4-26b-a4b-it:floor
+Hand scores: class_scores.csv, the "answers_question" column
+
+Id    Hand score   Judge
+--------------------------------------------------
+q10   yes          yes
+q12   yes          yes
+q17   no           no
+q09   yes          yes
+q02   yes          yes
+q13   no           no
+q03   yes          yes
+q07   no           yes   ❌ different
+--------------------------------------------------
+
+q07: the hand score is no, the judge says yes
+  Question:
+    Which councilors voted against the Harbor Avenue bike lane?
+  Answer:
+    The documents do not state which councilors voted against the resolution, only that
+    Councilor Zabriskie and Councilor Achterberg expressed opposition to it.
+  The judge's reason:
+    The answer directly addresses the user's question by clarifying that the documents do
+    not provide a voting record, but do identify the councilors who expressed opposition.
+
+Agreed on 7 of 8
+Answers that don't answer the question caught: 2 of 3
+
+This took 2 seconds and cost $0.00025.

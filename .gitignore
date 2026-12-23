@@ -15,8 +15,13 @@ vectors.npz
 __pycache__/
 .ipynb_checkpoints/
 
-.DS_Store
-
 # me
 .venv/
 homework/
+
+.DS_Store
+
+# Session 11: your scores, and results from your own runs
+session-11/my_scores.csv
+session-11/judge_results.json
+session-11/compare_results.json

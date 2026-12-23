@@ -1,0 +1,32 @@
+Judging:     answers_question, 8 answers from first_answers.json
+Judge model: google/gemma-4-26b-a4b-it:floor
+Hand scores: class_scores.csv, the "answers_question" column
+
+Id    Hand score   Judge
+--------------------------------------------------
+q08   yes          yes
+q16   no           no
+q05   no           no
+q04   yes          yes
+q11   yes          yes
+q06   yes          yes
+q14   yes          yes
+q15   no           yes   ❌ different
+--------------------------------------------------
+
+q15: the hand score is no, the judge says yes
+  Question:
+    Did the City Council approve the curb cameras, and when do they start issuing tickets?
+  Answer:
+    The City Council approved the curb cameras with an amendment requiring a written
+    report to the Council each January, but the documents do not state when they start
+    issuing tickets.
+  The judge's reason:
+    The answer correctly identifies that the Council approved the cameras with an
+    amendment and accurately notes that the documents do not provide a start date for
+    issuing tickets.
+
+Agreed on 7 of 8
+Answers that don't answer the question caught: 2 of 3
+
+This took 3 seconds and cost $0.00025.

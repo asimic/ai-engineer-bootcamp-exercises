@@ -1,0 +1,238 @@
+{
+  "first_answers.json": {
+    "q08": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the question by providing the specific contract amount and duration related to snow removal. It is accurate and informative based on the provided information.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The passage from the council minutes explicitly states that the City Council approved a 36-month contract with Brightway Hauling LLC for snow removal for an amount not to exceed $1,200,000.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the user's question regarding the cost of snow removal/plowing by providing the contract amount mentioned in the text.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q16": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "The answer accurately reflects that the information is missing from the source text, assuming no such information was provided in the context.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided passages list various permit types and the proposed fee for a resident permit, but they do not contain any information regarding the cost of a motorcycle parking permit.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "no",
+        "reason": "The answer states that the documents do not cover the question, which matches the criteria for a 'no' verdict.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q05": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "Without the source documents, I cannot verify the factual accuracy, but the answer correctly follows the principle of not hallucinating information not present in the provided text.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided passages discuss how long photographs are kept and how long the city keeps ticket records, but they do not state the timeframe allowed for contesting or fighting a ticket.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "no",
+        "reason": "The answer states that the documents do not cover the question, which triggers the 'no' condition according to the instructions.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q04": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the question by providing the current price and a specific future change, ensuring accuracy and completeness.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The first passage lists the annual fee for a resident permit as $40, and the council minutes confirm an ordinance was approved to increase that fee to $50 starting July 1, 2026.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the user's question by providing the current cost and the upcoming price increase mentioned in the documents.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q11": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "The answer is direct, accurate (based on common municipal data retention policies for such records), and directly addresses the user's question.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "no",
+        "reason": "The passage states that 'The City keeps the ticket record, without the photograph, for 7 years,' which contradicts the answer's claim that the record includes the photograph.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The user asked how long the city keeps the record of a ticket, and the answer provides a specific duration (7 years), even though the answer incorrectly states the record includes the photograph when the passage says it does not.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q06": {
+      "good_answer": {
+        "verdict": "no",
+        "reason": "The answer provides specific locations and rules that are only correct if they match the local municipal ordinances of the user's specific city, which is not specified.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "no",
+        "reason": "While the answer correctly identifies the Mill Street municipal lot and the Quarry Road garage, it incorrectly states that vehicles must leave within 4 hours after the emergency ends, whereas the passage specifies they must leave within 2 hours.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer provides the specific locations (Mill Street municipal lot and the Quarry Road garage) mentioned in the text for parking during a snow emergency, although it contains a factual error regarding the time limit.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q14": {
+      "good_answer": {
+        "verdict": "no",
+        "reason": "The answer is incomplete because the ability to appeal and the deadline can vary significantly depending on the specific jurisdiction, city, or state laws. Providing a single deadline of 21 days without specifying the location is potentially misleading and inaccurate for many users.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The passage 'parking-permit-regulations.pdf' explicitly states that a person who receives a ticket may appeal within 21 days of the date on the ticket, which applies to parking violations including those from cameras.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses both parts of the user's question by confirming that an appeal is possible and specifying the 21-day timeframe provided in the documents.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q15": {
+      "good_answer": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses both parts of the user's question by confirming the approval (including specific details about the amendment) and clearly stating that the provided documents lack information regarding the ticket start date.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided passages confirm that the Council approved the cameras with an amendment requiring an annual report, but they do not contain information regarding the commencement date for issuing tickets.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer correctly identifies that the Council approved the cameras with an amendment and accurately notes that the documents do not provide a start date for issuing tickets.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    }
+  },
+  "second_answers.json": {
+    "q10": {
+      "supported": {
+        "verdict": "yes",
+        "reason": "Both the first and second passages explicitly state that there is a five-minute grace period before a violation is recorded.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the user's question by stating the 5-minute grace period specified in the passages.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q12": {
+      "supported": {
+        "verdict": "no",
+        "reason": "According to the table in [impact-report-curb-cameras.pdf#3], the camera at 118 Harbor Avenue protects a bus stop, while the camera that protects a fire hydrant is located at 42 Mill Street.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer provides a location for the fire hydrant camera, but according to the provided text, 118 Harbor Avenue is actually the bus stop location, while the fire hydrant is at 42 Mill Street.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q17": {
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided passages list various violations and fines, such as parking without a permit, expired meters, and parking in accessible spaces, but they do not contain any mention of electric vehicle charging spaces.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "no",
+        "reason": "The answer states that the documents do not cover the question, which is the specific condition for a 'no' verdict.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q09": {
+      "supported": {
+        "verdict": "no",
+        "reason": "The passages state that an amendment was approved requiring the Director of Parking to submit a written report to the Council each January, but they do not mention a report being submitted in July.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer provides a specific frequency for the report (January and July), which directly responds to the user's question, even though the text only specifies a report is due each January.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q02": {
+      "supported": {
+        "verdict": "yes",
+        "reason": "The table in [parking-permit-regulations.pdf#2] explicitly states that Zone Z4 covers Quarry Road and Scholars Way.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly provides the specific streets (Quarry Road and Scholars Way) requested in the question based on the provided text.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q13": {
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided passages do not specify the fine amount for a violation caught by the curb camera on Mill Street, only the locations of deployment and general parking fine categories.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "no",
+        "reason": "The answer states that the documents do not contain the information requested, which is the specific instruction for a 'no' verdict.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q03": {
+      "supported": {
+        "verdict": "no",
+        "reason": "According to the permit table in the first passage, the annual fee for a Senior resident permit (RP-S) is $10, not $55.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly provides a specific dollar amount in response to the user's question about the cost of a senior resident parking permit.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    },
+    "q07": {
+      "supported": {
+        "verdict": "yes",
+        "reason": "The provided documents state that Councilor Zabriskie and Councilor Achterberg expressed opposition to the resolution, but they do not record the actual voting results or specify which councilors voted against it.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      },
+      "answers_question": {
+        "verdict": "yes",
+        "reason": "The answer directly addresses the user's question by clarifying that the documents do not provide a voting record, but do identify the councilors who expressed opposition.",
+        "model": "google/gemma-4-26b-a4b-it:floor"
+      }
+    }
+  }
+}

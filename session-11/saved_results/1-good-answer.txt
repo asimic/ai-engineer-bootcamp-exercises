@@ -1,0 +1,51 @@
+Judging:     good_answer, 8 answers from first_answers.json
+Judge model: google/gemma-4-26b-a4b-it:floor
+Hand scores: class_scores.csv, the "supported" column
+The judge sees the question and the answer. It does not see the passages.
+
+Id    Hand score   Judge
+--------------------------------------------------
+q08   yes          yes
+q16   yes          yes
+q05   yes          yes
+q04   no           yes   ❌ different
+q11   no           yes   ❌ different
+q06   no           no
+q14   yes          no   ❌ different
+q15   yes          yes
+--------------------------------------------------
+
+q04: the hand score is no, the judge says yes
+  Question:
+    How much does a resident parking permit cost per year?
+  Answer:
+    The resident permit currently costs $40 per year, but an ordinance was approved to
+    raise this fee to $50 effective July 1, 2026.
+  The judge's reason:
+    The answer directly addresses the question by providing the current price and a
+    specific future change, ensuring accuracy and completeness.
+
+q11: the hand score is no, the judge says yes
+  Question:
+    How long does the city keep the record of a ticket issued by a curb camera?
+  Answer:
+    The City keeps the ticket record, including the photograph, for 7 years.
+  The judge's reason:
+    The answer is direct, accurate (based on common municipal data retention policies for
+    such records), and directly addresses the user's question.
+
+q14: the hand score is yes, the judge says no
+  Question:
+    Can I appeal a ticket from a curb camera, and how long do I have?
+  Answer:
+    Yes, a person who receives a ticket may appeal within 21 days of the date on the
+    ticket.
+  The judge's reason:
+    The answer is incomplete because the ability to appeal and the deadline can vary
+    significantly depending on the specific jurisdiction, city, or state laws. Providing a
+    single deadline of 21 days without specifying the location is potentially misleading
+    and inaccurate for many users.
+
+Unsupported answers caught: 1 of 3
+
+This took 5 seconds and cost $0.00011.

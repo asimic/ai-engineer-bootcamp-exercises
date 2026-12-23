@@ -28,6 +28,7 @@ This is the same kind of work as pipeline/generate.py in your Project 2
 repository. The names are close, but the code is not the same.
 """
 import argparse
+import json
 import os
 
 from dotenv import load_dotenv
@@ -39,8 +40,22 @@ from search import MODES, NEEDS_EMBEDDINGS, load_chunks, load_vectors, search, w
 # The model gets these with every question. As they start, they say nothing
 # about the documents, so the model is free to ignore the passages, add to
 # them from its own memory, or guess.
-SYSTEM_PROMPT = """You are a helpful AI assistant."""
+SYSTEM_PROMPT = """You are a helpful AI assistant. You will be provded some source documents, but
+they may not contain all the information you need. Sometimes you will need to read between the lines.
+Never use the phrase \"Based on the documents provided\". Just get right to your answer.
+Always cite your sources using the format [Source: filename.pdf#page] after each sentence that uses information from a source. 
+If you use information from multiple sources in a sentence, cite them all at the end of the sentence.
 
+Put your answer in a JSON object with the answer, the sources you used, and whether the documents covered the question.
+Your answer should only contain JSON nothing else.
+The fields should be answer (a string), sources (a list of strings), and covered (a boolean).
+example output:
+{
+    "answer": "You have 30 days to appeal a parking ticket.",
+    "sources": ["parking-permit-regulations.pdf#3", "council-minutes-2026-03-12.pdf#2"],
+    "covered": true
+}
+"""
 
 # ---------- Exercise 2: label each passage ----------
 
@@ -59,7 +74,7 @@ def build_prompt(question, chunks):
     [parking-permit-regulations.pdf#3], so the model can say which passages
     it used.
     """
-    passages = "\n\n".join(chunk["text"] for chunk in chunks)
+    passages = "\n\n".join(f"[{where(chunk)}] {chunk['text']}" for chunk in chunks)
     return [
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": f"{passages}\n\n{question}"},
@@ -67,7 +82,6 @@ def build_prompt(question, chunks):
 
 
 # ---------- Exercise 3: check the reply ----------
-
 def read_reply(reply, chunks):
     """Turn the model's reply into a dictionary with three parts, after checking it.
 
@@ -95,7 +109,33 @@ def read_reply(reply, chunks):
 
     To test this function on five saved replies: python check_replies.py
     """
-    return {"answer": reply.strip(), "sources": [], "covered": True}
+    # Remove any lines starting with three backticks, which the model sometimes adds around the JSON
+    reply = "\n".join(line for line in reply.splitlines() if not line.startswith("```"))
+
+    print(f"Raw reply: {reply}")
+
+    # Try to parse the reply as JSON
+    try:
+        reply_dict = json.loads(reply)
+    except json.JSONDecodeError:
+        raise ValueError("The reply is not valid JSON.")
+
+    print(f"Reply dictionary: {reply_dict}")
+
+    # Check that all required fields are present and have the correct types
+    if not isinstance(reply_dict.get("answer"), str):
+        raise ValueError("The 'answer' field is missing or not a string.")
+    if not isinstance(reply_dict.get("sources"), list):
+        raise ValueError("The 'sources' field is missing or not a list.")
+    if not isinstance(reply_dict.get("covered"), bool):
+        raise ValueError("The 'covered' field is missing or not a boolean.")
+
+    # Check that all sources are valid
+    for source in reply_dict["sources"]:
+        if source not in [where(chunk) for chunk in chunks]:
+            raise ValueError(f"The source '{source}' is not one of the provided passages.")
+
+    return reply_dict
 
 
 # ---------- The code below is finished. You don't need to change it. ----------

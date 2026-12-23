@@ -1,0 +1,31 @@
+Judging:     supported, 8 answers from first_answers.json
+Judge model: google/gemma-4-26b-a4b-it:floor
+Hand scores: class_scores.csv, the "supported" column
+
+Id    Hand score   Judge
+--------------------------------------------------
+q08   yes          yes
+q16   yes          yes
+q05   yes          yes
+q04   no           yes   ❌ different
+q11   no           no
+q06   no           no
+q14   yes          yes
+q15   yes          yes
+--------------------------------------------------
+
+q04: the hand score is no, the judge says yes
+  Question:
+    How much does a resident parking permit cost per year?
+  Answer:
+    The resident permit currently costs $40 per year, but an ordinance was approved to
+    raise this fee to $50 effective July 1, 2026.
+  The judge's reason:
+    The first passage lists the annual fee for a resident permit as $40, and the council
+    minutes confirm an ordinance was approved to increase that fee to $50 starting July 1,
+    2026.
+
+Agreed on 7 of 8
+Unsupported answers caught: 2 of 3
+
+This took 3 seconds and cost $0.00024.

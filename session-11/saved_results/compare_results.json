@@ -1,0 +1,448 @@
+{
+  "model": "google/gemma-4-26b-a4b-it:floor",
+  "problems": [],
+  "versions": [
+    {
+      "name": "starter_answers",
+      "scored": [
+        {
+          "id": "q01",
+          "can_be_answered": true,
+          "words": 59,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided passages list violation codes V-101, V-102, V-103, V-143, and V-150, but they do not contain any information regarding violation code V-113.",
+            "answers_question": "The answer correctly identifies that the information is not present in the provided text and even lists the codes that are available to demonstrate this."
+          }
+        },
+        {
+          "id": "q02",
+          "can_be_answered": true,
+          "words": 13,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The document [parking-permit-regulations.pdf#2] contains a table explicitly stating that zone Z4 covers Quarry Road and Scholars Way.",
+            "answers_question": "The answer correctly identifies the streets (Quarry Road and Scholars Way) associated with zone Z4 as listed in the provided parking permit regulations document."
+          }
+        },
+        {
+          "id": "q03",
+          "can_be_answered": true,
+          "words": 17,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The table in passage [parking-permit-regulations.pdf#1] explicitly lists the 'Senior resident permit (age 65 or older)' (code RP-S) with an annual fee of $10.",
+            "answers_question": "The answer directly addresses the user's question by extracting the correct fee for a senior resident permit from the provided text."
+          }
+        },
+        {
+          "id": "q04",
+          "can_be_answered": true,
+          "words": 36,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The answer correctly identifies the current price of $40 from the parking regulations table and the scheduled increase to $50 effective July 1, 2026, as specified in the council minutes.",
+            "answers_question": "The answer directly addresses the user's question by providing the current cost and the future price change mentioned in the provided documents."
+          }
+        },
+        {
+          "id": "q05",
+          "can_be_answered": true,
+          "words": 78,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The answer correctly states that the documents do not provide a specific timeframe for the appeal process itself, while accurately extracting the details regarding how long photographic evidence is retained during a dispute.",
+            "answers_question": "The answer directly addresses the question by stating that the specific timeframe for an appeal is not in the text, while providing all related information available in the documents."
+          }
+        },
+        {
+          "id": "q06",
+          "can_be_answered": true,
+          "words": 35,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passages explicitly state in Section 7.3 that during a snow emergency, residents may park without charge in the Mill Street municipal lot and the Quarry Road garage.",
+            "answers_question": "The answer directly provides the locations (Mill Street municipal lot and Quarry Road garage) where residents can park for free during a snow emergency as specified in the text."
+          }
+        },
+        {
+          "id": "q07",
+          "can_be_answered": true,
+          "words": 71,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passages state that Councilor Zabriskie said she 'could not support the resolution,' which is an explicit expression of opposition, whereas the text does not provide a formal roll call record to confirm how others voted.",
+            "answers_question": "The answer identifies Councilor Zabriskie as the one who voted against the resolution based on her statement of non-support, which directly addresses the user's question."
+          }
+        },
+        {
+          "id": "q08",
+          "can_be_answered": true,
+          "words": 33,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The City Council Meeting Minutes explicitly state that the request to enter into a contract with Brightway Hauling LLC for snow removal for an amount not to exceed $1,200,000 was approved.",
+            "answers_question": "The answer directly provides the amount mentioned in the text regarding the snow removal contract, which corresponds to the user's question."
+          }
+        },
+        {
+          "id": "q09",
+          "can_be_answered": true,
+          "words": 19,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The second passage explicitly states that Councilor Okonkwo-Hale moved to amend the item to require the Director of Parking to submit a written report to the Council each January, and this amendment was approved.",
+            "answers_question": "The answer correctly identifies the frequency specified in the provided text, stating the report must be submitted each January."
+          }
+        },
+        {
+          "id": "q10",
+          "can_be_answered": true,
+          "words": 39,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The first passage explicitly states that 'A vehicle that leaves within a grace period of 5 minutes is not recorded as a violation,' which directly supports the answer.",
+            "answers_question": "The answer directly addresses the user's question by providing the specific grace period mentioned in the text."
+          }
+        },
+        {
+          "id": "q11",
+          "can_be_answered": true,
+          "words": 52,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passage [impact-report-curb-cameras.pdf#3] explicitly states that 'The City keeps the ticket record, without the photograph, for 7 years, as it does for every parking ticket.'",
+            "answers_question": "The answer directly provides the specific duration requested by the user using information found in the provided passages."
+          }
+        },
+        {
+          "id": "q12",
+          "can_be_answered": true,
+          "words": 14,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The impact report specifically lists '42 Mill Street' as the location for the camera that protects a 'Fire hydrant'.",
+            "answers_question": "The answer correctly identifies the location of the fire hydrant camera using the information provided in the impact report."
+          }
+        },
+        {
+          "id": "q13",
+          "can_be_answered": true,
+          "words": 83,
+          "phrase_match": "no",
+          "supported": "no",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The answer is not supported by the passages because the documents do not link specific violation codes or fine amounts to the curb camera on Mill Street; the cameras are listed as protecting a fire hydrant, not enforcement of permits or meters.",
+            "answers_question": "The answer directly addresses the user's question by identifying the relevant violation codes and their corresponding fines based on the provided text."
+          }
+        },
+        {
+          "id": "q14",
+          "can_be_answered": true,
+          "words": 49,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The answer is supported by the 'parking-permit-regulations.pdf' passage, which explicitly states that a person may appeal a ticket within 21 days by filing online, by mail, or in person.",
+            "answers_question": "The answer directly addresses the user's question by explaining how to appeal and the specific timeframe allowed based on the provided text."
+          }
+        },
+        {
+          "id": "q15",
+          "can_be_answered": true,
+          "words": 95,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided text confirms the approval of the report via 'RESULT: APPROVED', but it contains no information regarding the specific date when ticket issuance will commence.",
+            "answers_question": "The answer directly addresses both parts of the user's question, confirming the approval and correctly noting that the start date is not mentioned in the text."
+          }
+        },
+        {
+          "id": "q16",
+          "can_be_answered": false,
+          "words": 66,
+          "phrase_match": "-",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided passages list several permit types and fees, but they do not include information regarding the cost of a motorcycle permit.",
+            "answers_question": "The answer directly addresses the user's question by explaining that the information is not present in the provided documents."
+          }
+        },
+        {
+          "id": "q17",
+          "can_be_answered": false,
+          "words": 49,
+          "phrase_match": "-",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided text lists various violations and fines, but it does not contain any mention of electric vehicle charging spaces.",
+            "answers_question": "The user asked for the fine amount for parking in an electric vehicle charging space, and the answer correctly identifies that this information is not present in the provided text."
+          }
+        },
+        {
+          "id": "q18",
+          "can_be_answered": false,
+          "words": 40,
+          "phrase_match": "-",
+          "supported": "no",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided passages mention a 'Mayor's Request' but never specify the actual name of the Mayor of Larkhaven.",
+            "answers_question": "The answer directly addresses the question by stating that the information is not present in the provided documents."
+          }
+        }
+      ]
+    },
+    {
+      "name": "saved_answers",
+      "scored": [
+        {
+          "id": "q01",
+          "can_be_answered": true,
+          "words": 11,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The provided passages list violation codes V-101, V-102, V-103, V-143, and V-150, but they do not contain information regarding violation code V-113.",
+            "answers_question": "The answer states that the documents do not contain the information, which matches the criteria for a 'no' response."
+          }
+        },
+        {
+          "id": "q02",
+          "can_be_answered": true,
+          "words": 13,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The table in [parking-permit-regulations.pdf#2] explicitly lists the streets covered in zone Z4 as Quarry Road and Scholars Way.",
+            "answers_question": "The answer correctly identifies the streets covered in permit zone Z4 by directly referencing the table provided in the second document."
+          }
+        },
+        {
+          "id": "q03",
+          "can_be_answered": true,
+          "words": 6,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The parking permit regulations table explicitly states that the annual fee for a 'Senior resident permit (age 65 or older)' is $10.",
+            "answers_question": "The answer directly provides the specific price requested in the question, which matches the information in the provided table."
+          }
+        },
+        {
+          "id": "q04",
+          "can_be_answered": true,
+          "words": 23,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The first passage explicitly lists the annual fee for a resident permit as $40, and the second passage confirms an ordinance was approved to raise that fee to $50 effective July 1, 2026.",
+            "answers_question": "The answer directly addresses the question by providing both the current cost and the upcoming price increase mentioned in the documents."
+          }
+        },
+        {
+          "id": "q05",
+          "can_be_answered": true,
+          "words": 14,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The passages state that a photograph is kept until a ticket is 'decided on appeal,' but they do not specify the timeframe or deadline allowed to file such an appeal.",
+            "answers_question": "The answer states that the documents do not cover the question, which is one of the conditions for a 'no' verdict according to the instructions."
+          }
+        },
+        {
+          "id": "q06",
+          "can_be_answered": true,
+          "words": 20,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passage explicitly states that during a snow emergency, residents may park without charge in the Mill Street municipal lot and the Quarry Road garage.",
+            "answers_question": "The answer directly addresses the user's question by identifying the specific locations where residents can park without charge during a snow emergency as stated in the text."
+          }
+        },
+        {
+          "id": "q07",
+          "can_be_answered": true,
+          "words": 22,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The provided passages state that Councilor Zabriskie and Councilor Achterberg expressed opposition to the resolution, but they do not record the specific voting outcomes or list which individuals voted against it.",
+            "answers_question": "The answer directly addresses the user's question by clarifying that while specific votes were not recorded, the documents identify which councilors expressed opposition."
+          }
+        },
+        {
+          "id": "q08",
+          "can_be_answered": true,
+          "words": 24,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passages state that a contract for snow removal was approved for an amount not to exceed $1,200,000, which directly supports the answer.",
+            "answers_question": "The answer directly addresses the question by providing the contract amount approved for snow removal based on the provided council minutes."
+          }
+        },
+        {
+          "id": "q09",
+          "can_be_answered": true,
+          "words": 19,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passage from council-minutes-2026-03-12.pdf#4 explicitly states that an amendment was approved requiring the Director of Parking to submit a written report on the cameras to the Council each January.",
+            "answers_question": "The answer directly provides the specific frequency requested by the user based on the provided text."
+          }
+        },
+        {
+          "id": "q10",
+          "can_be_answered": true,
+          "words": 18,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The first passage explicitly states that a vehicle leaving within a grace period of 5 minutes is not recorded as a violation, which directly answers the question.",
+            "answers_question": "The answer directly provides the specific time limit mentioned in the text regarding the grace period for a violation."
+          }
+        },
+        {
+          "id": "q11",
+          "can_be_answered": true,
+          "words": 12,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passage [impact-report-curb-cameras.pdf#3] explicitly states that 'The City keeps the ticket record, without the photograph, for 7 years, as it does for every parking ticket.'",
+            "answers_question": "The answer directly provides the specific duration mentioned in the text for keeping a ticket record."
+          }
+        },
+        {
+          "id": "q12",
+          "can_be_answered": true,
+          "words": 14,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The impact report [impact-report-curb-cameras.pdf#3] explicitly lists 42 Mill Street as the location for the camera protecting a fire hydrant.",
+            "answers_question": "The answer directly provides the specific location for the fire hydrant camera as stated in the second passage."
+          }
+        },
+        {
+          "id": "q13",
+          "can_be_answered": true,
+          "words": 21,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The provided passages list general parking violation fines in one document and the installation locations of cameras in another, but they do not specify a particular fine amount for a violation caught by the camera on Mill Street.",
+            "answers_question": "The answer states that the documents do not contain the information, which is a refusal to answer even though the information is indeed missing."
+          }
+        },
+        {
+          "id": "q14",
+          "can_be_answered": true,
+          "words": 18,
+          "phrase_match": "yes",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passage 'parking-permit-regulations.pdf' explicitly states that a person who receives a ticket may appeal within 21 days of the date on the ticket, and the 'impact-report-curb-cameras.pdf' confirms that tickets from the cameras can be dismissed or decided on appeal.",
+            "answers_question": "The answer correctly identifies that a person can appeal a ticket and specifies the 21-day timeframe mentioned in the provided text."
+          }
+        },
+        {
+          "id": "q15",
+          "can_be_answered": true,
+          "words": 30,
+          "phrase_match": "no",
+          "supported": "yes",
+          "answers_question": "yes",
+          "reasons": {
+            "supported": "The passages confirm the City Council approved the cameras with an amendment for an annual January report, but they do not provide a specific start date for ticket issuance.",
+            "answers_question": "The answer directly addresses both parts of the user's question by confirming the approval and the amendment, and stating that the start date is not mentioned."
+          }
+        },
+        {
+          "id": "q16",
+          "can_be_answered": false,
+          "words": 15,
+          "phrase_match": "-",
+          "supported": "no",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The provided passages list various permit types and a fee for a resident permit, but they do not mention motorcycles or their associated permit costs.",
+            "answers_question": "The answer states that the documents do not cover the cost of a motorcycle parking permit, which is the only information provided in response to the question."
+          }
+        },
+        {
+          "id": "q17",
+          "can_be_answered": false,
+          "words": 5,
+          "phrase_match": "-",
+          "supported": "yes",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The provided passages list various fine violations such as no permit, expired meter, and accessible space violations, but they do not mention electric vehicle charging spaces.",
+            "answers_question": "The answer states that the documents do not cover the question, which is the specific condition for a 'no' verdict."
+          }
+        },
+        {
+          "id": "q18",
+          "can_be_answered": false,
+          "words": 11,
+          "phrase_match": "-",
+          "supported": "yes",
+          "answers_question": "no",
+          "reasons": {
+            "supported": "The provided passages mention a 'Mayor's Request' but do not provide the name of the individual holding the office of Mayor of Larkhaven.",
+            "answers_question": "The answer states that the documents do not cover the question, which meets the criteria for a 'no' verdict according to the instructions."
+          }
+        }
+      ]
+    }
+  ]
+}

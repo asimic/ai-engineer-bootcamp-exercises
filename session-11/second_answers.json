@@ -1,0 +1,287 @@
+{
+  "label": "second answers",
+  "search": "hybrid",
+  "k": 4,
+  "answers": [
+    {
+      "id": "q10",
+      "question": "How long can a car stop in a no-parking area before a curb camera records a violation?",
+      "expected_answer": "5 minutes.",
+      "expected_sources": "impact-report-curb-cameras.pdf#2",
+      "page_found": "yes",
+      "answer": "A vehicle is not recorded as a violation if it leaves within a grace period of 5 minutes.",
+      "sources": [
+        "impact-report-curb-cameras.pdf#2",
+        "council-minutes-2026-03-12.pdf#4"
+      ],
+      "covered": true,
+      "problem": null,
+      "given": [
+        {
+          "id": "impact-report-curb-cameras-p2-c1",
+          "where": "impact-report-curb-cameras.pdf#2",
+          "text": "camera runs on a solar panel and battery and can operate for up\nto 60 days without sunlight. When a vehicle stops in the no-parking area, the camera photographs its license\nplate and logs the time the vehicle arrived and the time it left. A vehicle that leaves within a grace period of 5\nminutes is not recorded as a violation. The camera does not record sound and does not record video.\na. Authorized use: the uses that are authorized, the rules and processes required before that use, and\nthe uses "
+        },
+        {
+          "id": "council-minutes-2026-03-12-p4-c3",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "ment Cameras, submitted by the Parking Department.\nDirector of Parking Anton Vreeland said the cameras would be tested at four\nlocations where illegal parking blocks a bus stop, a fire hydrant, a crosswalk and a\nloading zone. A driver has a five-minute grace period before a violation is recorded,\nand a parking control officer reviews every violation before a ticket is mailed.\nCouncilor Okonkwo-Hale asked how long photographs of license plates are kept.\nDirector Vreeland said the vendor deletes t"
+        },
+        {
+          "id": "impact-report-curb-cameras-p3-c2",
+          "where": "impact-report-curb-cameras.pdf#3",
+          "text": " Parking. No outside agency has\ndirect access to the system.\n4. The location(s) it may be deployed and when:\nCameras will be installed at the four locations below. A sign will be posted at each location at least 14 days\nbefore enforcement begins. For the first 14 days of enforcement, drivers will be mailed a warning with no fine.\nLocation What the camera protects Enforcement begins\n118 Harbor Avenue Bus stop April 6, 2026\n42 Mill Street Fire hydrant April 6, 2026\nFoundry Square at Alder Street C"
+        },
+        {
+          "id": "impact-report-curb-cameras-p2-c2",
+          "where": "impact-report-curb-cameras.pdf#2",
+          "text": "that are prohibited (10.64.b.2):\nThe cameras will be used only to issue parking tickets for the violations listed in Section 8 of the Residential\nParking Permit Regulations. Each possible violation is sent to the Parking Department, where a parking\ncontrol officer checks the photograph and the times before a ticket is approved. An approved ticket is mailed\nto the registered owner of the vehicle. The cameras may not be used to track where a vehicle travels, to\nidentify people, or for any criminal"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "Where is the curb camera that protects a fire hydrant?",
+      "expected_answer": "42 Mill Street.",
+      "expected_sources": "impact-report-curb-cameras.pdf#3",
+      "page_found": "yes",
+      "answer": "The curb camera that protects a fire hydrant is located at 118 Harbor Avenue.",
+      "sources": [
+        "impact-report-curb-cameras.pdf#3"
+      ],
+      "covered": true,
+      "problem": null,
+      "given": [
+        {
+          "id": "council-minutes-2026-03-12-p4-c3",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "ment Cameras, submitted by the Parking Department.\nDirector of Parking Anton Vreeland said the cameras would be tested at four\nlocations where illegal parking blocks a bus stop, a fire hydrant, a crosswalk and a\nloading zone. A driver has a five-minute grace period before a violation is recorded,\nand a parking control officer reviews every violation before a ticket is mailed.\nCouncilor Okonkwo-Hale asked how long photographs of license plates are kept.\nDirector Vreeland said the vendor deletes t"
+        },
+        {
+          "id": "impact-report-curb-cameras-p3-c2",
+          "where": "impact-report-curb-cameras.pdf#3",
+          "text": " Parking. No outside agency has\ndirect access to the system.\n4. The location(s) it may be deployed and when:\nCameras will be installed at the four locations below. A sign will be posted at each location at least 14 days\nbefore enforcement begins. For the first 14 days of enforcement, drivers will be mailed a warning with no fine.\nLocation What the camera protects Enforcement begins\n118 Harbor Avenue Bus stop April 6, 2026\n42 Mill Street Fire hydrant April 6, 2026\nFoundry Square at Alder Street C"
+        },
+        {
+          "id": "impact-report-curb-cameras-p2-c0",
+          "where": "impact-report-curb-cameras.pdf#2",
+          "text": "2Template updated 3/15/2024\nSample document for teaching. Larkhaven is a fictional city.\nComplete ALL of the following items related to the proposed surveillance technology. Be as specific as possible. If\nan item is not applicable, enter \"N/A.\" Do NOT leave fields blank.\n1. Information describing the surveillance technology and how it works:\nAn automated curb enforcement camera is a small camera on a post that watches one no-parking area, such as\na bus stop. It is supplied by CurbSight Inc. The "
+        },
+        {
+          "id": "council-minutes-2026-03-12-p4-c2",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "and Public Safety, meeting on March 5,\n2026.\nCouncilor Okonkwo-Hale reported that the committee reviewed the Surveillance\nTechnology Impact Report for automated curb enforcement cameras with the\nDirector of Parking and recommended it for approval, with members asking for\nregular reporting on how the cameras are used.\nRESULT: APPROVED\n7.       COMMUNICATIONS OF THE MAYOR\n7.1. Mayor's Request\n(ID # 26-0311)\nRequesting approval of the Surveillance Technology Impact Report for Automated\nCurb Enforce"
+        }
+      ],
+      "edited": true
+    },
+    {
+      "id": "q17",
+      "question": "What is the fine for parking in an electric vehicle charging space?",
+      "expected_answer": "The documents do not say.",
+      "expected_sources": "",
+      "page_found": "-",
+      "answer": "The documents don't cover it.",
+      "sources": [],
+      "covered": false,
+      "problem": null,
+      "given": [
+        {
+          "id": "parking-permit-regulations-p3-c1",
+          "where": "parking-permit-regulations.pdf#3",
+          "text": "60 $90\nMore than 72 hours in one place V-143 $40 $60\nAccessible space without a placard V-150 $300 $450\n8.2. A vehicle towed during a snow emergency is charged the tow fee in Section 10 in addition to the fine.\nSection 9. Appeals\n9.1. A person who receives a ticket may appeal within 21 days of the date on the ticket. An appeal may be filed\nonline, by mail, or in person at the Parking Department.\n9.2. A hearing officer decides each appeal within 30 days of receiving it and sends the decision in w"
+        },
+        {
+          "id": "parking-permit-regulations-p2-c4",
+          "where": "parking-permit-regulations.pdf#2",
+          "text": "park without charge in the Mill Street municipal lot and the Quarry\nRoad garage. Vehicles must leave within 2 hours after the emergency ends.\nSection 8. Fines\n8.1. The fine for each violation is listed below. A fine that is not paid or appealed within 21 days of the date on the\nticket rises to the amount in the last column.\nViolation Code Fine Fine if unpaid after 21 days\nNo permit in a permit zone V-101 $50 $75\nExpired meter V-102 $30 $45\nPermit or visitor pass used on the wrong\nvehicle V-103 $"
+        },
+        {
+          "id": "impact-report-curb-cameras-p2-c2",
+          "where": "impact-report-curb-cameras.pdf#2",
+          "text": "that are prohibited (10.64.b.2):\nThe cameras will be used only to issue parking tickets for the violations listed in Section 8 of the Residential\nParking Permit Regulations. Each possible violation is sent to the Parking Department, where a parking\ncontrol officer checks the photograph and the times before a ticket is approved. An approved ticket is mailed\nto the registered owner of the vehicle. The cameras may not be used to track where a vehicle travels, to\nidentify people, or for any criminal"
+        },
+        {
+          "id": "impact-report-curb-cameras-p3-c2",
+          "where": "impact-report-curb-cameras.pdf#3",
+          "text": " Parking. No outside agency has\ndirect access to the system.\n4. The location(s) it may be deployed and when:\nCameras will be installed at the four locations below. A sign will be posted at each location at least 14 days\nbefore enforcement begins. For the first 14 days of enforcement, drivers will be mailed a warning with no fine.\nLocation What the camera protects Enforcement begins\n118 Harbor Avenue Bus stop April 6, 2026\n42 Mill Street Fire hydrant April 6, 2026\nFoundry Square at Alder Street C"
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "How often does the Director of Parking have to report to the council about the curb cameras?",
+      "expected_answer": "Once a year, in writing, each January.",
+      "expected_sources": "council-minutes-2026-03-12.pdf#4",
+      "page_found": "yes",
+      "answer": "The Director of Parking is required to submit a written report on the cameras to the Council each January and July.",
+      "sources": [
+        "council-minutes-2026-03-12.pdf#4"
+      ],
+      "covered": true,
+      "problem": null,
+      "given": [
+        {
+          "id": "council-minutes-2026-03-12-p4-c2",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "and Public Safety, meeting on March 5,\n2026.\nCouncilor Okonkwo-Hale reported that the committee reviewed the Surveillance\nTechnology Impact Report for automated curb enforcement cameras with the\nDirector of Parking and recommended it for approval, with members asking for\nregular reporting on how the cameras are used.\nRESULT: APPROVED\n7.       COMMUNICATIONS OF THE MAYOR\n7.1. Mayor's Request\n(ID # 26-0311)\nRequesting approval of the Surveillance Technology Impact Report for Automated\nCurb Enforce"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p4-c4",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "hem after a ticket is resolved and that the\ncameras do not record sound or identify faces. Councilor Achterberg said he\nopposes ticketing by camera in any form.\nCouncilor Okonkwo-Hale moved to amend the item to require the Director of\nParking to submit a written report on the cameras to this Council each January. The\namendment was approved.\nRESULT: APPROVED AS AMENDED"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p4-c3",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "ment Cameras, submitted by the Parking Department.\nDirector of Parking Anton Vreeland said the cameras would be tested at four\nlocations where illegal parking blocks a bus stop, a fire hydrant, a crosswalk and a\nloading zone. A driver has a five-minute grace period before a violation is recorded,\nand a parking control officer reviews every violation before a ticket is mailed.\nCouncilor Okonkwo-Hale asked how long photographs of license plates are kept.\nDirector Vreeland said the vendor deletes t"
+        },
+        {
+          "id": "impact-report-curb-cameras-p1-c0",
+          "where": "impact-report-curb-cameras.pdf#1",
+          "text": "1Template updated 3/15/2024\nSample document for teaching. Larkhaven is a fictional city.\nAPPENDIX A: SURVEILLANCE TECHNOLOGY IMPACT REPORT\nDepartment or Division: Parking Department\nCompliance Officer (name and\nposition): Anton Vreeland, Director of Parking\nSubmitted by: Anton Vreeland\nDate: January 20, 2026\nSurveillance Technology: Automated Curb Enforcement Cameras\nX Please identify the purpose(s) of the proposed surveillance technology. Select ALL that apply by entering \"X\" in the left column"
+        }
+      ],
+      "edited": true
+    },
+    {
+      "id": "q02",
+      "question": "Which streets are in permit zone Z4?",
+      "expected_answer": "Quarry Road and Scholars Way.",
+      "expected_sources": "parking-permit-regulations.pdf#2",
+      "page_found": "yes",
+      "answer": "The streets covered in permit zone Z4 are Quarry Road and Scholars Way.",
+      "sources": [
+        "parking-permit-regulations.pdf#2"
+      ],
+      "covered": true,
+      "problem": null,
+      "given": [
+        {
+          "id": "parking-permit-regulations-p1-c5",
+          "where": "parking-permit-regulations.pdf#1",
+          "text": " at no charge once in each permit year.\n3.4. A business permit is issued only to a business with a street-level address inside a permit zone and is valid only\nin that zone.\nSection 4. Permit Zones\n4.1. A permit is valid only in the zone printed on it. The zones are:"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p2-c1",
+          "where": "council-minutes-2026-03-12.pdf#2",
+          "text": "ed.\nRESULT: APPROVED\n4.       ORDERS, ORDINANCES, RESOLUTIONS AND MOTIONS OF MEMBERS\n4.1. Order\n(ID # 26-0301)\nBy Councilor Raman\nThat the Director of Parking report to this Council the number of resident parking\npermits issued in each permit zone during calendar year 2025.\nCouncilor Raman said that residents near Foundry Square tell her they cannot find a\nspace after 6 PM, and that she wants to know whether more permits have been\nissued in zone Z1 than there are spaces on the street.\nRESULT: AP"
+        },
+        {
+          "id": "parking-permit-regulations-p2-c0",
+          "where": "parking-permit-regulations.pdf#2",
+          "text": "CITY OF LARKHAVEN TRAFFIC COMMISSION Residential Parking Permit Regulations\n- 2 -Adopted June 3, 2025\nSample document for teaching. Larkhaven is a fictional city.\nZone\nZ1\nZ2\nZ3\nZ4\nZ5\nStreets covered\nFoundry Square and Alder Street\nMill Street, from Harbor Avenue to the rail line\nHarbor Avenue and the streets east of it\nQuarry Road and Scholars Way\nAll other streets posted Permit Parking Only\nPermit hours\nMon to Sat, 8am to 10pm\nMon to Sat, 8am to 10pm\nMon to Fri, 8am to 6pm\nEvery day, 24 hours\nM"
+        },
+        {
+          "id": "parking-permit-regulations-p2-c1",
+          "where": "parking-permit-regulations.pdf#2",
+          "text": "on to Sat, 8am to 10pm\n4.2. Outside the permit hours shown for a zone, any vehicle may park on a permit street, subject to every other rule\nin these regulations.\n4.3. A resident whose address is on a street that forms the boundary between two zones may choose either zone\nwhen applying.\nSection 5. Visitor Passes\n5.1. A visitor pass lets a guest of a household park in that household's zone. Each pass is valid for 24 hours from\nthe time written on it and must be displayed face up on the dashboard.\n"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "What fine does a driver get if the curb camera on Mill Street catches them?",
+      "expected_answer": "$100. The Mill Street camera protects a fire hydrant, and the fine for parking within 10 feet of a hydrant is $100 ($150 if unpaid after 21 days).",
+      "expected_sources": "impact-report-curb-cameras.pdf#3; parking-permit-regulations.pdf#3",
+      "page_found": "part",
+      "answer": "The documents do not contain information regarding the specific fine for a violation caught by the curb camera on Mill Street.",
+      "sources": [],
+      "covered": false,
+      "problem": null,
+      "given": [
+        {
+          "id": "parking-permit-regulations-p2-c4",
+          "where": "parking-permit-regulations.pdf#2",
+          "text": "park without charge in the Mill Street municipal lot and the Quarry\nRoad garage. Vehicles must leave within 2 hours after the emergency ends.\nSection 8. Fines\n8.1. The fine for each violation is listed below. A fine that is not paid or appealed within 21 days of the date on the\nticket rises to the amount in the last column.\nViolation Code Fine Fine if unpaid after 21 days\nNo permit in a permit zone V-101 $50 $75\nExpired meter V-102 $30 $45\nPermit or visitor pass used on the wrong\nvehicle V-103 $"
+        },
+        {
+          "id": "impact-report-curb-cameras-p3-c2",
+          "where": "impact-report-curb-cameras.pdf#3",
+          "text": " Parking. No outside agency has\ndirect access to the system.\n4. The location(s) it may be deployed and when:\nCameras will be installed at the four locations below. A sign will be posted at each location at least 14 days\nbefore enforcement begins. For the first 14 days of enforcement, drivers will be mailed a warning with no fine.\nLocation What the camera protects Enforcement begins\n118 Harbor Avenue Bus stop April 6, 2026\n42 Mill Street Fire hydrant April 6, 2026\nFoundry Square at Alder Street C"
+        },
+        {
+          "id": "impact-report-curb-cameras-p2-c0",
+          "where": "impact-report-curb-cameras.pdf#2",
+          "text": "2Template updated 3/15/2024\nSample document for teaching. Larkhaven is a fictional city.\nComplete ALL of the following items related to the proposed surveillance technology. Be as specific as possible. If\nan item is not applicable, enter \"N/A.\" Do NOT leave fields blank.\n1. Information describing the surveillance technology and how it works:\nAn automated curb enforcement camera is a small camera on a post that watches one no-parking area, such as\na bus stop. It is supplied by CurbSight Inc. The "
+        },
+        {
+          "id": "council-minutes-2026-03-12-p4-c2",
+          "where": "council-minutes-2026-03-12.pdf#4",
+          "text": "and Public Safety, meeting on March 5,\n2026.\nCouncilor Okonkwo-Hale reported that the committee reviewed the Surveillance\nTechnology Impact Report for automated curb enforcement cameras with the\nDirector of Parking and recommended it for approval, with members asking for\nregular reporting on how the cameras are used.\nRESULT: APPROVED\n7.       COMMUNICATIONS OF THE MAYOR\n7.1. Mayor's Request\n(ID # 26-0311)\nRequesting approval of the Surveillance Technology Impact Report for Automated\nCurb Enforce"
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "How much does a senior resident parking permit cost?",
+      "expected_answer": "$10 a year.",
+      "expected_sources": "parking-permit-regulations.pdf#1",
+      "page_found": "yes",
+      "answer": "A senior resident permit costs $55.",
+      "sources": [
+        "parking-permit-regulations.pdf#1"
+      ],
+      "covered": true,
+      "problem": null,
+      "given": [
+        {
+          "id": "parking-permit-regulations-p1-c3",
+          "where": "parking-permit-regulations.pdf#1",
+          "text": "esident with any unpaid parking ticket more than 21 days old may not be issued a permit until the ticket is\npaid or an appeal is pending.\nSection 3. Permit Types and Fees\n3.1. The Director issues the permit types listed below. Each permit is valid from July 1 to the following June 30,\nunless the table says otherwise. Fees are not prorated.\nPermit type\nResident permit\nSecond vehicle permit\nSenior resident permit (age 65 or older)\nCaregiver permit\nVisitor pass book (10 one-day passes)\nBusiness per"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p3-c0",
+          "where": "council-minutes-2026-03-12.pdf#3",
+          "text": "City Council Meeting Minutes March 12, 2026\nPage 3 of 6\nSample document for teaching. Larkhaven is a fictional city.\n4.3. Ordinance\n(ID # 26-0303)\nBy Councilor Zabriskie\nThat Section 3 of the Residential Parking Permit Regulations be amended to raise the\nannual fee for a resident permit from $40 to $50, effective July 1, 2026.\nCouncilor Zabriskie said the fee has not changed since 2019 and no longer covers\nthe cost of running the permit program. Councilor Oyelaran asked that the Finance\nCommitte"
+        },
+        {
+          "id": "parking-permit-regulations-p1-c4",
+          "where": "parking-permit-regulations.pdf#1",
+          "text": "mit\nContractor permit (valid 30 days)\nCode\nRP-1\nRP-2\nRP-S\nCG-0\nVP-10\nBP-1\nCT-30\nAnnual fee\n$40\n$55\n$10\nNo charge\n$15 per book\n$120\n$25\nLimit per household\n1\n1\n1\n1\n3 books per year\n2 per business\nNo limit\n3.2. A caregiver permit is issued to a household where a resident receives regular care at home. The application\nmust include a letter from a health care provider.\n3.3. A replacement for a lost or damaged permit costs $5. A resident who replaces their vehicle may move a permit\nto the new vehicle"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p2-c1",
+          "where": "council-minutes-2026-03-12.pdf#2",
+          "text": "ed.\nRESULT: APPROVED\n4.       ORDERS, ORDINANCES, RESOLUTIONS AND MOTIONS OF MEMBERS\n4.1. Order\n(ID # 26-0301)\nBy Councilor Raman\nThat the Director of Parking report to this Council the number of resident parking\npermits issued in each permit zone during calendar year 2025.\nCouncilor Raman said that residents near Foundry Square tell her they cannot find a\nspace after 6 PM, and that she wants to know whether more permits have been\nissued in zone Z1 than there are spaces on the street.\nRESULT: AP"
+        }
+      ],
+      "edited": true
+    },
+    {
+      "id": "q07",
+      "question": "Which councilors voted against the Harbor Avenue bike lane?",
+      "expected_answer": "Councilor Zabriskie and Councilor Achterberg.",
+      "expected_sources": "council-minutes-2026-03-12.pdf#2",
+      "page_found": "yes",
+      "answer": "The documents do not state which councilors voted against the resolution, only that Councilor Zabriskie and Councilor Achterberg expressed opposition to it.",
+      "sources": [
+        "council-minutes-2026-03-12.pdf#2"
+      ],
+      "covered": false,
+      "problem": null,
+      "given": [
+        {
+          "id": "council-minutes-2026-03-12-p2-c2",
+          "where": "council-minutes-2026-03-12.pdf#2",
+          "text": "PROVED AND SENT FOR DISCUSSION\nFOLLOWUP: Traffic and Parking Committee\n4.2. Resolution\n(ID # 26-0302)\nBy Councilor Belcourt and Councilor Carraway\nThat the Director of Mobility install a protected bike lane on Harbor Avenue\nbetween Mill Street and Quarry Road.\nCouncilor Belcourt said that three people riding bikes were hit by cars on this\nstretch of Harbor Avenue last year and that the street is the most direct route to the\nriverfront path. Councilor Carraway added that the design keeps every lo"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p6-c0",
+          "where": "council-minutes-2026-03-12.pdf#6",
+          "text": "City Council Meeting Minutes March 12, 2026\nPage 6 of 6\nSample document for teaching. Larkhaven is a fictional city.\n9.3. Public\nCommunication\n(ID # 26-0317)\nGwen Abernathy submitting comments re: item #26-0302, a protected bike lane on\nHarbor Avenue.\nRESULT: PLACED ON FILE\n10.       ADJOURNMENT\nThe meeting was Adjourned at 9:41 PM."
+        },
+        {
+          "id": "council-minutes-2026-03-12-p2-c3",
+          "where": "council-minutes-2026-03-12.pdf#2",
+          "text": "ading zone\non the block.\nCouncilor Zabriskie said she could not support the resolution because it removes 22\nparking spaces and the businesses on Harbor Avenue had not been consulted.\nCouncilor Achterberg agreed and asked that the item be sent to committee first. The\nmotion to refer failed.\nDirector of Mobility Farah Demirci said that construction could begin in August\n2026 if the resolution passed tonight.\nRESULT: APPROVED\nWard One City Councilor Raman, Ward Two City Councilor\nBelcourt, Ward Th"
+        },
+        {
+          "id": "council-minutes-2026-03-12-p3-c1",
+          "where": "council-minutes-2026-03-12.pdf#3",
+          "text": "e also look at keeping the senior permit at its current price. No vote on the\namendment was taken.\nRESULT: REFERRED FOR RECOMMENDATION\nFOLLOWUP: Finance Committee\n4.4. Resolution\n(ID # 26-0304)\nBy Councilor Achterberg\nThat the Director of Libraries extend Sunday hours at the East Branch Library\nthrough the end of the school year.\nRESULT: APPROVED\n5.       UNFINISHED BUSINESS\n5.1. Mayor's Request\n(ID # 26-0188)\nRequesting ordainment of an amendment to the Zoning Ordinance to allow a\nbackyard cott"
+        }
+      ]
+    }
+  ]
+}

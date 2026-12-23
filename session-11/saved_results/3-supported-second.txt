@@ -1,0 +1,20 @@
+Judging:     supported, 8 answers from second_answers.json
+Judge model: google/gemma-4-26b-a4b-it:floor
+Hand scores: class_scores.csv, the "supported" column
+
+Id    Hand score   Judge
+--------------------------------------------------
+q10   yes          yes
+q12   no           no
+q17   yes          yes
+q09   no           no
+q02   yes          yes
+q13   yes          yes
+q03   no           no
+q07   yes          yes
+--------------------------------------------------
+
+Agreed on 8 of 8
+Unsupported answers caught: 3 of 3
+
+This took 3 seconds and cost $0.00023.
