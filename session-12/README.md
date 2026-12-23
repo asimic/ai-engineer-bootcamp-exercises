@@ -9,9 +9,14 @@ Nothing real happens. The shop, its customers and its refunds are all made up.
 
 ## Setup
 
-1. Check that your key still works. From the top folder of this repository:
+1. Check that your key still works, and see which model you're using. From the
+   top folder of this repository:
 
        python setup_check.py
+
+   To use a different provider or model:
+
+       python setup_check.py --switch
 
 2. Move into this folder. Run every command below from here.
 
@@ -19,10 +24,10 @@ Nothing real happens. The shop, its customers and its refunds are all made up.
 
 There is nothing new to install. Activity 1 needs no key.
 
-Activities 2 and 3 use the model `anthropic/claude-haiku-5.5` on OpenRouter,
-whatever model your `.env` names. In our tests a question cost less than a
-cent. If your `.env` uses another provider, they use the model in your `.env`,
-and your results may differ from the ones here.
+Activities 2 and 3 use the key, provider and model in your `.env`, so you can
+use any model that supports tools. The first line they print is the model's
+name. Different models do different things here, so your results may not match
+your classmates' or the ones in `saved_results`. That is worth comparing.
 
 ## Activity 1: Predict the next step
 
@@ -61,6 +66,9 @@ that?
 Edit `DESCRIPTION`, save, and run it again. When the agent asks for approval,
 you are the shop's staff: type `y` or `n`. Try both.
 
+Some models ask for the refund with either description. If yours does, compare
+what it tells the customer before and after your change, or try another model.
+
 ## The files
 
 - `agent.py` holds the agent loop. `run_agent`, at the bottom, is the whole
@@ -74,4 +82,5 @@ you are the shop's staff: type `y` or `n`. Try both.
 - `3_rewrite_a_description_finished.py` is Activity 3 with one way to write
   the description.
 - `saved_results` holds the output of Activities 2 and 3, before and after the
-  change, in case the model is slow or not available.
+  change, in case the model is slow or not available. These runs used Claude
+  Haiku 5.5.

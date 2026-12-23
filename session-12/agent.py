@@ -15,17 +15,17 @@ from openai import APIError, APIStatusError, OpenAI
 
 from shop_tools import SYSTEM_PROMPT, needs_approval
 
-# Tonight's activities were tested with this model. If your .env uses a
-# provider other than OpenRouter, the model in your .env is used instead.
-OPENROUTER_MODEL = "anthropic/claude-haiku-5.5"
-
 MAX_STEPS = 12  # the most times we call the model for one question
 
 _client = None
 
 
 def call_model(messages, tools):
-    """Send the conversation and the tools to the model, and return its reply."""
+    """Send the conversation and the tools to the model, and return its reply.
+
+    The key, the provider's address and the model all come from the .env file
+    at the top of the repository.
+    """
     global _client
     if _client is None:
         load_dotenv()
@@ -34,8 +34,8 @@ def call_model(messages, tools):
             raise SystemExit(f"❌ .env is missing {', '.join(missing)}. "
                              "Go up one folder (cd ..), run python setup_check.py, then come back (cd session-12).")
         _client = OpenAI(base_url=os.environ["LLM_BASE_URL"], api_key=os.environ["LLM_API_KEY"], timeout=60)
-    on_openrouter = "openrouter.ai" in os.environ["LLM_BASE_URL"]
-    model = OPENROUTER_MODEL if on_openrouter else os.environ["LLM_MODEL"]
+        print("MODEL:", os.environ["LLM_MODEL"])
+    model = os.environ["LLM_MODEL"]
 
     # What the model sees of each tool. It never sees the function's code.
     options = {}
@@ -46,7 +46,12 @@ def call_model(messages, tools):
     try:
         response = _client.chat.completions.create(model=model, messages=messages, max_tokens=3000, **options)
     except APIStatusError as error:
+        cant_use_tools = ""
+        if tools and error.status_code in (400, 404, 422):
+            cant_use_tools = ("Some models can't use tools. If setup_check.py works but this doesn't, try another model:\n"
+                              "go up one folder (cd ..) and run python setup_check.py --switch.\n")
         raise SystemExit(f"❌ The provider returned error {error.status_code} for the model {model}.\n"
+                         f"{cant_use_tools}"
                          "To check your key, go up one folder (cd ..) and run python setup_check.py.\n"
                          f"Details: {error}")
     except APIError as error:
