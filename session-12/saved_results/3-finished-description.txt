@@ -1,0 +1,31 @@
+CUSTOMER: The Dutch oven in order 1050 arrived cracked. Please refund me.
+TOOLS: find_orders, get_order, check_stock, read_returns_policy, issue_refund, send_replacement, send_message, track_package
+
+  AGENT USES get_order {"order_id": 1050}
+  RESULT {"id": 1050, "customer_id": 1, "ordered": "2026-12-13", "status": "delivered", "delivered": "2026-12-18", "tracking_number": "TRK-7790", "items": [{"product_id": 6, "name": "Enamel Dutch oven", "quantity": 1, "price_paid": 139.0, "final_sale": false}]}
+
+  AGENT USES read_returns_policy {}
+  RESULT # Returns policy, Fernhill Home
+
+**Changed your mind?** You can return most items within 30 days of delivery. We refund the price you actually paid, not the current price.
+
+**Damaged on arrival?** Tell us within 14 days of delivery. You can choose a replacement or a full refund of the price you paid. If the item is out of stock we cannot send a replacement, so we offer the refund.
+
+**Final sale.** Items marked final sale cannot be returned, unless they arrived damaged.
+
+**Large refunds.** Any refund over $100 needs approval from a member of staff before it is sent.
+
+**Not delivered yet?** An order can only be returned once it has been delivered.
+
+**How long refunds take.** Refunds reach your original payment method within 5 working days.
+
+
+AGENT: Order 1050 was delivered on December 18, so it's within the 14-day damage window, and the Dutch oven isn't final sale. I'll request a full refund of $139.00. Refunds over $100 need staff approval, so I'll send it for review now.
+
+  AGENT USES issue_refund {"order_id": 1050, "product_id": 6, "amount": 139.0, "reason": "Enamel Dutch oven arrived cracked (damaged on arrival), customer requested full refund. Delivered 2026-12-18, reported within 14 days."}
+
+  APPROVAL NEEDED: issue_refund {"order_id": 1050, "product_id": 6, "amount": 139.0, "reason": "Enamel Dutch oven arrived cracked (damaged on arrival), customer requested full refund. Delivered 2026-12-18, reported within 14 days."}
+  You are the shop's staff. Approve this? (y/n) y
+  RESULT Refund of $139.00 issued for product 6 in order 1050.
+
+AGENT: Your refund of $139.00 for the cracked Enamel Dutch oven in order 1050 has been issued. It should reach your original payment method within 5 working days.

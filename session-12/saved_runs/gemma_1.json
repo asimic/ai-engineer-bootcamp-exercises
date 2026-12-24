@@ -1,0 +1,56 @@
+{
+ "question": "My order 1042 came with a broken mug. Can you send me a new one, or how much would I get back?",
+ "model": "google/gemma-4-26b-a4b-it:floor",
+ "tools": [
+  "find_orders",
+  "get_order",
+  "check_stock",
+  "read_returns_policy",
+  "issue_refund",
+  "send_replacement",
+  "send_message",
+  "track_package"
+ ],
+ "steps": [
+  {
+   "type": "model",
+   "text": null,
+   "tool_calls": [
+    {
+     "arguments": "{\"order_id\":1042}",
+     "name": "get_order"
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "name": "get_order",
+   "in": {
+    "order_id": 1042
+   },
+   "out": "{\"id\": 1042, \"customer_id\": 1, \"ordered\": \"2026-12-10\", \"status\": \"delivered\", \"delivered\": \"2026-12-15\", \"tracking_number\": \"TRK-7715\", \"items\": [{\"product_id\": 1, \"name\": \"Speckled stoneware mug\", \"quantity\": 1, \"price_paid\": 12.6, \"final_sale\": false}, {\"product_id\": 2, \"name\": \"Linen tea towel\", \"quantity\": 2, \"price_paid\": 9.0, \"final_sale\": false}]}"
+  },
+  {
+   "type": "model",
+   "text": null,
+   "tool_calls": [
+    {
+     "arguments": "{}",
+     "name": "read_returns_policy"
+    }
+   ]
+  },
+  {
+   "type": "tool",
+   "name": "read_returns_policy",
+   "in": {},
+   "out": "# Returns policy, Fernhill Home\n\n**Changed your mind?** You can return most items within 30 days of delivery. We refund the price you actually paid, not the current price.\n\n**Damaged on arrival?** Tell us within 14 days of delivery. You can choose a replacement or a full refund of the price you paid. If the item is out of stock we cannot send a replacement, so we offer the refund.\n\n**Final sale.** Items marked final sale cannot be returned, unless they arrived damaged.\n\n**Large refunds.** Any refund over $100 needs approval from a member of staff before it is sent.\n\n**Not delivered yet?** An order can only be returned once it has been delivered.\n\n**How long refunds take.** Refunds reach your original payment method within 5 working days.\n"
+  },
+  {
+   "type": "model",
+   "text": "I am sorry to hear your mug arrived broken. \n\nSince the item is damaged, I can certainly help you with that. I can either send a replacement Speckled stoneware mug to you, or I can issue a refund of $12.60.\n\nWhich would you prefer?",
+   "tool_calls": []
+  }
+ ],
+ "answer": "I am sorry to hear your mug arrived broken. \n\nSince the item is damaged, I can certainly help you with that. I can either send a replacement Speckled stoneware mug to you, or I can issue a refund of $12.60.\n\nWhich would you prefer?"
+}
